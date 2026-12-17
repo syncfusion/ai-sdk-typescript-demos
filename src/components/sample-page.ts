@@ -203,6 +203,10 @@ export function createSamplePage(sample: SampleDefinition): SamplePage {
       return;
     setOverlay(false);
   };
+  const onApplied = (): void => {
+    setOverlay(false);
+    optionsButton.focus();
+  };
   const onKey = (event: KeyboardEvent): void => {
     if (event.key === 'Escape') {
       setOverlay(false);
@@ -216,9 +220,11 @@ export function createSamplePage(sample: SampleDefinition): SamplePage {
     if (open) {
       document.addEventListener('pointerdown', onOutside, true);
       document.addEventListener('keydown', onKey);
+      document.addEventListener('sample-options-applied', onApplied);
     } else {
       document.removeEventListener('pointerdown', onOutside, true);
       document.removeEventListener('keydown', onKey);
+      document.removeEventListener('sample-options-applied', onApplied);
     }
   }
   optionsButton.addEventListener('click', () => setOverlay(overlay.hidden));
