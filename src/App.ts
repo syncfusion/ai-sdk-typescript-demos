@@ -9,7 +9,7 @@ import { isTab, normalizeTab, replaceRoute, startRouter } from './router';
 import { findSample } from './samples';
 import { ONLINE_DEMO, refreshConnection } from './sdk/model-mode';
 
-const TITLE = 'Syncfusion AI SDK Sample Browser';
+const TITLE = 'Syncfusion AI SDK TypeScript Samples';
 const TAB_TITLES: Record<string, string> = {
   app: 'App',
   demo: 'Demo',
