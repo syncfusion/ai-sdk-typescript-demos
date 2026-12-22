@@ -51,4 +51,4 @@ To remove the Syncfusion trial banner, set `VITE_SYNCFUSION_LICENSE_KEY` in `.en
 
 ## Learn more
 
-See the [AI SDK TypeScript user guide](https://sf-ai-sdk-ug-docs.pages.dev/typescript/).
+See the [AI SDK TypeScript user guide](https://help.syncfusion.com/ai-sdk/typescript/overview).
