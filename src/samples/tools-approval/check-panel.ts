@@ -271,6 +271,10 @@ export function createCheckPanel(getRuntime: () => ToolsRuntime): CheckPanel {
   const ask = (request: ApprovalRequest, signal: AbortSignal): Promise<Decision> =>
     new Promise((resolve) => {
       cardHost.replaceChildren();
+      // The card joins the results where it was asked: what already ran stays above it, what follows goes below.
+      resultHost.hidden = false;
+      resultHost.append(cardHost);
+      answerEl = undefined;
       approvalShown = true;
       const host = createElement('div', { className: 'ta-card', attrs: { 'data-state': 'pending' } });
       cardHost.append(host);
@@ -346,7 +350,7 @@ export function createCheckPanel(getRuntime: () => ToolsRuntime): CheckPanel {
           : o.text;
     const base = {
       toolName: o.toolName,
-      title: view.title,
+      title: `${view.title}: ${o.toolName}`,
       expanded: true,
       showApproval: false,
       showInput: false,
