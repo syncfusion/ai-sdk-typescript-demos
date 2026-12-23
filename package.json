@@ -7,9 +7,13 @@
     "dev": "vite",
     "build": "npm run typecheck && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json"
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "hide-license": "gulp hide-license",
+    "predev": "npm run hide-license",
+    "prebuild": "npm run hide-license"
   },
   "devDependencies": {
+    "gulp": "^5.0.0",
     "@types/node": "^22.10.0",
     "typescript": "^5.4.0",
     "vite": "^7.0.0"
