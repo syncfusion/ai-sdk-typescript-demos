@@ -47,8 +47,6 @@ Do not commit `.env`; it is ignored by git.
 
 ## License
 
-`npm run dev` and `npm run build` run the Gulp `hide-license` task (copied from `ej-showcase-helper`) to hide the Syncfusion license banner.
-
 To remove the Syncfusion trial banner, set `VITE_SYNCFUSION_LICENSE_KEY` in `.env`. The key is built into the page, so use a key that is meant for client-side use. Get a key from your Syncfusion account. Syncfusion packages require a valid Syncfusion license; see the [Syncfusion licensing documentation](https://help.syncfusion.com/).
 
 ## Learn more
